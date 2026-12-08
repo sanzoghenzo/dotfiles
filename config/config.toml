@@ -21,6 +21,7 @@ builtin = "history-watch"
 "pacman:mpv" = "latest"
 "aur:herdr-app-desktop-bin" = "latest"
 "pacman:wtype" = "latest"
+"pacman:podman" = "latest"
 
 [tools]
 bat = "latest"
