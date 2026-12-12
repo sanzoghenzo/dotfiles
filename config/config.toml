@@ -23,6 +23,7 @@ builtin = "history-watch"
 "pacman:wtype" = "latest"
 "pacman:podman" = "latest"
 "pacman:distrobox" = "latest"
+"pacman:opencode" = "latest"
 
 [tools]
 bat = "latest"
