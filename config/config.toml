@@ -24,6 +24,7 @@ builtin = "history-watch"
 "pacman:podman" = "latest"
 "pacman:distrobox" = "latest"
 "pacman:opencode" = "latest"
+"pacman:podman-compose" = "latest"
 
 [tools]
 bat = "latest"
