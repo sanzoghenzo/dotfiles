@@ -44,6 +44,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/zed/settings.json",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.pi/agent/settings.json",
       "autosave": true,
       "encrypt": false,
@@ -67,6 +73,7 @@
   "permissions": {
     "home/.config/gh": 489,
     "home/.config/incus": 488,
+    "home/.config/zed/settings.json": 384,
     "home/.pi": 448,
     "home/.pi/agent": 448
   }
