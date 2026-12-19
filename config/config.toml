@@ -6,6 +6,7 @@ idiomatic_version_file_enable_tools = ["rust"]
 builtin = "history-watch"
 
 [bootstrap.packages]
+"pacman:paru" = "latest"
 # WM
 "pacman:niri" = { env = "desktop" }
 "pacman:dms-shell" = { env = "desktop" }
