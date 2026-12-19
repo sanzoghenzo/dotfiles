@@ -14,7 +14,7 @@ builtin = "history-watch"
 "pacman:dux-gop" = "latest"
 "pacman:sddm" = { env = "desktop" }
 "pacman:greetd" = { env = "desktop" }
-"aur:greetd-dms-greeter-git" = { env = "desktop" }
+"aur:dux-greeter-bin" = { env = "desktop" }
 # STT
 "aur:handy-bin" = { env = "desktop" }
 "pacman:wtype" = { env = "desktop" }
@@ -38,7 +38,7 @@ builtin = "history-watch"
 "pacman:podman-compose" = "latest"
 "pacman:distrobox" = "latest"
 "pacman:opencode" = "latest"
-"aur:herdr-app-desktop-bin" = { env = "desktop" }
+"aur:herdr-app-bin" = { env = "desktop" }
 
 
 [tools]
