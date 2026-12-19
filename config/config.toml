@@ -43,6 +43,7 @@ uv = "latest"
 "~/.config/gh/config.yml" = { mode = "track" }
 "~/.config/git/config" = { mode = "track" }
 "~/.config/herdr/config.toml" = { mode = "track" }
+"~/.config/incus/config.yml" = { mode = "track" }
 "~/.config/mise/config.toml" = { mode = "track" }
 "~/.config/starship.toml" = { mode = "track" }
 "~/.pi/agent/settings.json" = { mode = "track" }

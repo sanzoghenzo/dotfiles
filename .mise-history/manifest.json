@@ -32,6 +32,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/incus/config.yml",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/starship.toml",
       "autosave": true,
       "encrypt": false,
@@ -60,6 +66,7 @@
   "recipients": [],
   "permissions": {
     "home/.config/gh": 489,
+    "home/.config/incus": 488,
     "home/.pi": 448,
     "home/.pi/agent": 448
   }
