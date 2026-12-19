@@ -72,9 +72,6 @@
   "recipients": [],
   "permissions": {
     "home/.config/gh": 489,
-    "home/.config/incus": 488,
-    "home/.config/zed/settings.json": 384,
-    "home/.pi": 448,
-    "home/.pi/agent": 448
+    "home/.config/gh/config.yml": 384
   }
 }
