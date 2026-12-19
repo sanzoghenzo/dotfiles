@@ -7,38 +7,35 @@ builtin = "history-watch"
 
 [bootstrap.packages]
 "pacman:rbw" = "latest"
-"flatpak:md.obsidian.Obsidian" = "latest"
-"flatpak:dev.zed.Zed" = "latest"
-"flatpak:it.mijorus.gearlever" = "latest"
-"pacman:obsidian" = "latest"
-"pacman:zed" = "latest"
-"aur:handy-bin" = "latest"
-"pacman:opencloud-desktop" = "latest"
-"aur:photocraft-bin" = "latest"
-"aur:wordcraft-bin" = "latest"
-"aur:gridcraft-bin" = "latest"
+"pacman:obsidian" = { env = "desktop" }
+"pacman:zed" = { env = "desktop" }
+"aur:handy-bin" = { env = "desktop" }
+"pacman:opencloud-desktop" = { env = "desktop" }
+"aur:photocraft-bin" = { env = "desktop" }
+"aur:wordcraft-bin" = { env = "desktop" }
+"aur:gridcraft-bin" = { env = "desktop" }
 "pacman:gvfs" = "latest"
 "pacman:gvfs-dnssd" = "latest"
-"pacman:mpv" = "latest"
-"aur:herdr-app-desktop-bin" = "latest"
-"pacman:wtype" = "latest"
+"pacman:mpv" = { env = "desktop" }
+"aur:herdr-app-desktop-bin" = { env = "desktop" }
+"pacman:wtype" = { env = "desktop" }
 "pacman:podman" = "latest"
+"pacman:podman-compose" = "latest"
 "pacman:distrobox" = "latest"
 "pacman:opencode" = "latest"
-"pacman:podman-compose" = "latest"
 
 [tools]
 bat = "latest"
-bun = "latest"
 ffmpeg = "9.0.2"
 fnox = { version = "latest", workflow = "release.yml" }
 gh = "latest"
 "github:abiosoft/incus-apply" = "0.1.2"
 pi = "latest"
 ripgrep = "latest"
-rust = "latest"
 starship = "latest"
 superfile = "latest"
+bun = "latest"
+rust = "latest"
 uv = "latest"
 
 [dotfiles]
