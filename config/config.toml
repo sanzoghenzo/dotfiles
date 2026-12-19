@@ -14,8 +14,8 @@ builtin = "history-watch"
 "aur:photocraft-bin" = { env = "desktop" }
 "aur:wordcraft-bin" = { env = "desktop" }
 "aur:gridcraft-bin" = { env = "desktop" }
-"pacman:gvfs" = "latest"
-"pacman:gvfs-dnssd" = "latest"
+"pacman:gvfs" = { env = "desktop" }
+"pacman:gvfs-dnssd" = { env = "desktop" }
 "pacman:mpv" = { env = "desktop" }
 "aur:herdr-app-desktop-bin" = { env = "desktop" }
 "pacman:wtype" = { env = "desktop" }
@@ -23,6 +23,12 @@ builtin = "history-watch"
 "pacman:podman-compose" = "latest"
 "pacman:distrobox" = "latest"
 "pacman:opencode" = "latest"
+"pacman:niri" = { env = "desktop" }
+"pacman:dms-shell" = { env = "desktop" }
+"pacman:cliphist" = { env = "desktop" }
+"pacman:dux-gop" = "latest"
+"pacman:sddm" = { env = "desktop" }
+"pacman:greetd" = { env = "desktop" }
 
 [tools]
 bat = "latest"
