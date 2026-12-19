@@ -6,29 +6,37 @@ idiomatic_version_file_enable_tools = ["rust"]
 builtin = "history-watch"
 
 [bootstrap.packages]
-"pacman:rbw" = "latest"
-"pacman:obsidian" = { env = "desktop" }
-"pacman:zed" = { env = "desktop" }
-"aur:handy-bin" = { env = "desktop" }
-"pacman:opencloud-desktop" = { env = "desktop" }
-"aur:photocraft-bin" = { env = "desktop" }
-"aur:wordcraft-bin" = { env = "desktop" }
-"aur:gridcraft-bin" = { env = "desktop" }
-"pacman:gvfs" = { env = "desktop" }
-"pacman:gvfs-dnssd" = { env = "desktop" }
-"pacman:mpv" = { env = "desktop" }
-"aur:herdr-app-desktop-bin" = { env = "desktop" }
-"pacman:wtype" = { env = "desktop" }
-"pacman:podman" = "latest"
-"pacman:podman-compose" = "latest"
-"pacman:distrobox" = "latest"
-"pacman:opencode" = "latest"
+# WM
 "pacman:niri" = { env = "desktop" }
 "pacman:dms-shell" = { env = "desktop" }
 "pacman:cliphist" = { env = "desktop" }
 "pacman:dux-gop" = "latest"
 "pacman:sddm" = { env = "desktop" }
 "pacman:greetd" = { env = "desktop" }
+"aur:greetd-dms-greeter-git" = { env = "desktop" }
+# STT
+"aur:handy-bin" = { env = "desktop" }
+"pacman:wtype" = { env = "desktop" }
+# password manager
+"pacman:rbw" = "latest"
+# productivity
+"pacman:obsidian" = { env = "desktop" }
+"pacman:opencloud-desktop" = { env = "desktop" }
+"aur:photocraft-bin" = { env = "desktop" }
+"aur:wordcraft-bin" = { env = "desktop" }
+"aur:gridcraft-bin" = { env = "desktop" }
+"pacman:mpv" = { env = "desktop" }
+# for nfs on nautilus
+"pacman:gvfs" = { env = "desktop" }
+"pacman:gvfs-dnssd" = { env = "desktop" }
+# development and AI
+"pacman:zed" = { env = "desktop" }
+"pacman:podman" = "latest"
+"pacman:podman-compose" = "latest"
+"pacman:distrobox" = "latest"
+"pacman:opencode" = "latest"
+"aur:herdr-app-desktop-bin" = { env = "desktop" }
+
 
 [tools]
 bat = "latest"
