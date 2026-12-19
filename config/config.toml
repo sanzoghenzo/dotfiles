@@ -20,7 +20,7 @@ builtin = "history-watch"
 "pacman:wtype" = { env = "desktop" }
 # password manager
 "pacman:rbw" = "latest"
-"pacman:007" = { env = "desktop" }
+"pacman:oo7" = { env = "desktop" }
 "pacman:libsecret" = { env = "desktop" }
 # productivity
 "pacman:obsidian" = { env = "desktop" }
