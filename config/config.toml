@@ -54,6 +54,7 @@ superfile = "latest"
 bun = "latest"
 rust = "latest"
 uv = "latest"
+helix = "latest"
 
 [dotfiles]
 "~/.bashrc" = { mode = "track" }
